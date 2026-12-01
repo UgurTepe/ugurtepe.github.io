@@ -9,7 +9,7 @@ window.downloadFiles = [
     {
         "path": "files/CV_Academic.pdf",
         "title": "Academic CV",
-        "bytes": 110131,
+        "bytes": 117714,
         "key": "download-de4f191973f3cc20dbc4832e2a35af2f64e286bf"
     },
     {
